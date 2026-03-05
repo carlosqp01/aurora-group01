@@ -1,0 +1,19 @@
+<svg width="500" height="200" viewBox="0 0 500 200" xmlns="http://www.w3.org/2000/svg">
+
+<rect width="500" height="200" fill="#0B0F2B"></rect>
+
+<defs>
+<linearGradient id="aurora" x1="0%" y1="0%" x2="100%" y2="0%">
+<stop offset="0%" style="stop-color:#22D3EE"></stop>
+<stop offset="50%" style="stop-color:#2563EB"></stop>
+<stop offset="100%" style="stop-color:#7C3AED"></stop>
+</linearGradient>
+</defs>
+
+<path d="M60 120 Q120 40 180 120 T300 120" stroke="url(#aurora)" stroke-width="6" fill="none"></path>
+
+<text x="250" y="150" font-size="40" text-anchor="middle" fill="white" font-family="Arial">
+AURORA GROUP
+</text>
+
+</svg>
